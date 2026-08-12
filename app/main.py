@@ -18,7 +18,7 @@ def _headers() -> dict:
     }
 
 
-mcp = FastMCP("github-mcp", host="0.0.0.0", post=8000)
+mcp = FastMCP("github-mcp", host="0.0.0.0", port=8000)
 
 @mcp.tool()
 def list_repos() -> list[dict]:

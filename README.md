@@ -34,3 +34,5 @@ You can run the server using:
 ```bash
 uv run python app/main.py
 ```
+
+The server will be active on `http://127.0.0.1:8000`.
